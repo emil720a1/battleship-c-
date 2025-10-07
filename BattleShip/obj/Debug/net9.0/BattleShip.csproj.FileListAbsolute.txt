@@ -1,0 +1,14 @@
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/bin/Debug/net9.0/BattleShip
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/bin/Debug/net9.0/BattleShip.deps.json
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/bin/Debug/net9.0/BattleShip.runtimeconfig.json
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/bin/Debug/net9.0/BattleShip.dll
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/bin/Debug/net9.0/BattleShip.pdb
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.AssemblyInfoInputs.cache
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.AssemblyInfo.cs
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.csproj.CoreCompileInputs.cache
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.dll
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/refint/BattleShip.dll
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.pdb
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.genruntimeconfig.cache
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/ref/BattleShip.dll
