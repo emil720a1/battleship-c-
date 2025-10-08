@@ -12,3 +12,4 @@
 /Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.pdb
 /Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.genruntimeconfig.cache
 /Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/ref/BattleShip.dll
+/Users/mcaleg2006/RiderProjects/BattleShip/BattleShip/obj/Debug/net9.0/BattleShip.sourcelink.json
